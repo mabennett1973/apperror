@@ -5,34 +5,45 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mabennett1973-app-error"
 version = "1.0.0"
-description = "TODO: Add project description"
+description = "A reusable application error handling library with automatic logging integration across packages and modules"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "LGPL-3.0-or-later"
 authors = [
-    { name = "Your Name", email = "your.email@example.com" }
+    { name = "Mark Bennett", email = "mark@bennettuk.com" }
 ]
-keywords = []
+keywords = ["error-handling", "logging", "exception", "application-error"]
 classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed",
 ]
 
 dependencies = [
-    "mabennett1973-app-logger"
+    "mabennett1973-app-logger",
 ]
 
 [project.optional-dependencies]
 dev = [
     "build",
-    "pytest",
+    "pytest>=7.0",
+    "pytest-mock",
 ]
 
 [project.urls]
 Homepage = "https://github.com/mabennett1973/mabennett1973-app-error"
 Repository = "https://github.com/mabennett1973/mabennett1973-app-error"
 Issues = "https://github.com/mabennett1973/mabennett1973-app-error/issues"
+Changelog = "https://github.com/mabennett1973/mabennett1973-app-error/releases"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
