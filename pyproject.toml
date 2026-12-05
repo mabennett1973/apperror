@@ -3,33 +3,29 @@ requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mabennett1973-app-error"
+name = "mab73-apperror"
 version = "1.0.0"
 description = "A reusable application error handling library with automatic logging integration across packages and modules"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "LGPL-3.0-or-later"
 authors = [
     { name = "Mark Bennett", email = "mark@bennettuk.com" }
 ]
 keywords = ["error-handling", "logging", "exception", "application-error"]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Software Development :: Quality Assurance",
     "Typing :: Typed",
 ]
 
 dependencies = [
-    "mabennett1973-app-logger",
+    "mab73-applogger",
 ]
 
 [project.optional-dependencies]
@@ -40,17 +36,17 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mabennett1973/mabennett1973-app-error"
-Repository = "https://github.com/mabennett1973/mabennett1973-app-error"
-Issues = "https://github.com/mabennett1973/mabennett1973-app-error/issues"
-Changelog = "https://github.com/mabennett1973/mabennett1973-app-error/releases"
+Homepage = "https://github.com/mabennett1973/apperror"
+Repository = "https://github.com/mabennett1973/apperror"
+Issues = "https://github.com/mabennett1973/apperror/issues"
+Changelog = "https://github.com/mabennett1973/apperror/releases"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["mabennett1973_app_error*"]
+include = ["mab73_apperror*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -58,4 +54,4 @@ python_files = ["test_*.py"]
 python_functions = ["test_*"]
 
 [tool.uv.sources]
-mabennett1973-app-logger = { path = "../mabennett1973_app_logger", editable = true }
+mab73-applogger = { path = "../applogger", editable = true }

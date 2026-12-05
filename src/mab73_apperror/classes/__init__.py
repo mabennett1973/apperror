@@ -1,5 +1,5 @@
 """
-Classes for the app logger package.
+Classes for the app error package.
 """
 
 from .app_error import AppError

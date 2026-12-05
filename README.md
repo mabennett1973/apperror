@@ -1,10 +1,10 @@
-# mabennett1973-app-error
+# mab73-apperror
 
 A powerful, reusable application error handling library for Python that provides structured error management with automatic logging integration across packages and modules.
 
 ## Description
 
-`mabennett1973-app-error` is a lightweight error handling utility that wraps Python's built-in `Exception` class to provide structured error reporting with integrated logging. It's designed to work seamlessly with [`mabennett1973-app-logger`](https://github.com/mabennett1973/mabennett1973-app-logger) (or any standard `logging.Logger`) to provide centralized error control at the application level.
+`mab73-apperror` is a lightweight error handling utility that wraps Python's built-in `Exception` class to provide structured error reporting with integrated logging. It's designed to work seamlessly with [`mab73-applogger`](https://github.com/mabennett1973/applogger) (or any standard `logging.Logger`) to provide centralized error control at the application level.
 
 This library is particularly powerful when used across an application with multiple packages and modules, allowing you to:
 - Catch and log different error types across separate packages
@@ -29,14 +29,14 @@ This library is particularly powerful when used across an application with multi
 ### From PyPI
 
 ```bash
-pip install mabennett1973-app-error
+pip install mab73-apperror
 ```
 
 ### From Source
 
 ```bash
-git clone https://github.com/mabennett1973/mabennett1973-app-error
-cd mabennett1973-app-error
+git clone https://github.com/mabennett1973/apperror
+cd apperror
 pip install -e .
 ```
 
@@ -51,7 +51,7 @@ pip install -e ".[dev]"
 ### Basic Usage
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Create and raise an error
 raise AppError(
@@ -65,8 +65,8 @@ raise AppError(
 
 ```python
 import logging
-from mabennett1973_app_error import AppError
-from mabennett1973_app_logger import AppLogger, LoggingConfig
+from mab73_apperror import AppError
+from mab73_applogger import AppLogger, LoggingConfig
 
 # Setup once in your main application
 logger = AppLogger("my_application")
@@ -84,10 +84,10 @@ raise AppError(
 
 ```python
 # Most common - just get AppError
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Direct access (same as above)
-from mabennett1973_app_error.classes.app_error import AppError
+from mab73_apperror.classes.app_error import AppError
 ```
 
 ## Usage Examples
@@ -95,7 +95,7 @@ from mabennett1973_app_error.classes.app_error import AppError
 ### Basic Error Handling
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 try:
     # Some operation that might fail
@@ -112,7 +112,7 @@ except AppError as e:
 ### Error with Context Parameters
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 try:
     # Operation with specific context
@@ -138,7 +138,7 @@ except AppError as e:
 ### Critical Errors
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Mark an error as critical (logged at CRITICAL level)
 raise AppError(
@@ -152,7 +152,7 @@ raise AppError(
 ### Errors with Next Action Guidance
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 try:
     raise AppError(
@@ -171,7 +171,7 @@ except AppError as e:
 ### Sensitive Data Separation
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 try:
     raise AppError(
@@ -196,7 +196,7 @@ except AppError as e:
 ### Disabling Automatic Logging
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Some errors shouldn't be logged (e.g., expected validation errors)
 raise AppError(
@@ -212,7 +212,7 @@ raise AppError(
 Create domain-specific error classes that automatically inherit all functionality:
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Database errors
 class DatabaseError(AppError):
@@ -243,7 +243,7 @@ except DatabaseError as e:
 Create hierarchical error classes for better organization:
 
 ```python
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Base application error
 class ApplicationError(AppError):
@@ -278,8 +278,8 @@ except QueryError as e:
 Configure different loggers for different error categories:
 
 ```python
-from mabennett1973_app_error import AppError
-from mabennett1973_app_logger import AppLogger, LoggingConfig
+from mab73_apperror import AppError
+from mab73_applogger import AppLogger, LoggingConfig
 
 # Setup base logger
 base_logger = AppLogger("my_app")
@@ -296,8 +296,8 @@ AuthenticationError.configure(security_logger)
 ### Integration with AppLogger
 
 ```python
-from mabennett1973_app_error import AppError
-from mabennett1973_app_logger import AppLogger, LoggingConfig
+from mab73_apperror import AppError
+from mab73_applogger import AppLogger, LoggingConfig
 import logging
 
 # Configure with AppLogger
@@ -323,7 +323,7 @@ raise AppError(
 
 ```python
 import logging
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 # Configure with standard logging.Logger
 logger = logging.getLogger("my_app")
@@ -398,9 +398,9 @@ Your custom logger can access these via the log record's `__dict__` or using the
 ## Project Structure
 
 ```
-mabennett1973_app_error/
+apperror/
 ├── src/
-│   └── mabennett1973_app_error/
+│   └── mab73_apperror/
 │       ├── __init__.py          # Public API
 │       └── classes/
 │           └── app_error.py     # AppError class
@@ -425,7 +425,7 @@ mabennett1973_app_error/
 
 ### Prerequisites
 
-- Python 3.10+
+- Python 3.11+
 - [uv](https://github.com/astral-sh/uv)
 
 ### Setting Up Development Environment
@@ -526,8 +526,8 @@ Setup your logger configuration in your main application entry point:
 
 ```python
 # main.py
-from mabennett1973_app_logger import AppLogger, LoggingConfig
-from mabennett1973_app_error import AppError
+from mab73_applogger import AppLogger, LoggingConfig
+from mab73_apperror import AppError
 
 logger = AppLogger("my_app")
 AppError.configure(logger)
@@ -539,7 +539,7 @@ AppError.configure(logger)
 
 ```python
 # errors.py
-from mabennett1973_app_error import AppError
+from mab73_apperror import AppError
 
 class DatabaseError(AppError):
     pass
@@ -617,11 +617,11 @@ Contributions are welcome! Please read our [Contributing Guide](.github/CONTRIBU
 
 ## License
 
-This project is licensed under the GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later). See the [LICENSES](Licenses) folder for details.
+This project is licensed under the GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later). See the [LICENSES](LICENSES) folder for details.
 
 ## Related Packages
 
-- **[mabennett1973-app-logger](https://github.com/mabennett1973/mabennett1973-app-logger)**: The companion logging library that works seamlessly with this error handler
+- **[mab73-applogger](https://github.com/mabennett1973/applogger)**: The companion logging library that works seamlessly with this error handler
 
 ## Acknowledgments
 
@@ -630,5 +630,5 @@ This project is built on Python's excellent [logging module](https://docs.python
 ---
 
 **Author**: Mark Bennett  
-**Repository**: [GitHub](https://github.com/mabennett1973/mabennett1973-app-error)  
-**Issues**: [Report Issues](https://github.com/mabennett1973/mabennett1973-app-error/issues)
+**Repository**: [GitHub](https://github.com/mabennett1973/apperror)  
+**Issues**: [Report Issues](https://github.com/mabennett1973/apperror/issues)

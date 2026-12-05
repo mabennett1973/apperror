@@ -1,5 +1,5 @@
 import logging
-from mabennett1973_app_logger import AppLogger
+from mab73_applogger import AppLogger
 
 class AppError(Exception):
 
@@ -13,8 +13,8 @@ class AppError(Exception):
 
     def __init__(
         self,
-        error_code: int,
         message: str,
+        error_code: int = 0,
         client_message: str | None = None,
         error_param: dict | None = None,
         error_sensitive_param: dict | None = None,

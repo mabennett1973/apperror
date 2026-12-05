@@ -1,8 +1,8 @@
 """
-mabennett1973-app-error: A reusable application error library.
+mab73-apperror: A reusable application error library.
 
 This package provides a simple, configurable error handling solution built on Python's
-standard Exception and mabennett1973-app-logger.
+standard Exception and mab73-applogger.
 """
 
 from .classes.app_error import AppError

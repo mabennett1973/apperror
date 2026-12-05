@@ -7,8 +7,8 @@ import os
 import tempfile
 import pytest
 
-from mabennett1973_app_error import AppError
-from mabennett1973_app_logger import AppLogger, LoggingConfig, HandlerFactory
+from mab73_apperror import AppError
+from mab73_applogger import AppLogger, LoggingConfig, HandlerFactory
 
 
 class TestAppErrorWithAppLogger:

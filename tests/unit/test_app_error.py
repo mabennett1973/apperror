@@ -6,8 +6,8 @@ import logging
 import pytest
 from unittest.mock import MagicMock, patch
 
-from mabennett1973_app_error import AppError
-from mabennett1973_app_logger import AppLogger, LoggingConfig
+from mab73_apperror import AppError
+from mab73_applogger import AppLogger, LoggingConfig
 
 
 class TestAppErrorInitialization:

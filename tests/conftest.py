@@ -6,8 +6,8 @@ import logging
 import pytest
 from unittest.mock import MagicMock
 
-from mabennett1973_app_error import AppError
-from mabennett1973_app_logger import AppLogger, LoggingConfig
+from mab73_app_error import AppError
+from mab_applogger import AppLogger, LoggingConfig
 
 
 @pytest.fixture(autouse=True)
