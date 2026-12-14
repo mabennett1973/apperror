@@ -52,7 +52,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "build", marker = "extra == 'dev'" },
-    { name = "mab73-applogger", editable = "../applogger" },
+    { name = "mab73-applogger" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=7.0" },
     { name = "pytest-mock", marker = "extra == 'dev'" },
 ]
@@ -61,16 +61,11 @@ provides-extras = ["dev"]
 [[package]]
 name = "mab73-applogger"
 version = "1.0.0"
-source = { editable = "../applogger" }
-
-[package.metadata]
-requires-dist = [
-    { name = "build", marker = "extra == 'dev'" },
-    { name = "mypy", marker = "extra == 'dev'" },
-    { name = "pytest", marker = "extra == 'dev'" },
-    { name = "pytest-cov", marker = "extra == 'dev'" },
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/23/2f/d8049bfa0ef085817b2398acc03648523272ff112872bd4edb813422c333/mab73_applogger-1.0.0.tar.gz", hash = "sha256:38c0596174514ee3f61add53ae6e7a2c49d7f19e1622865514513efa4b8e35b7", size = 13894, upload-time = "2026-12-14T13:24:40.628Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/51/91/60c30301be798038fd2cfebe7a01e0e2ad99e6d6eaf9b06be624ff223c1c/mab73_applogger-1.0.0-py3-none-any.whl", hash = "sha256:b9e120786959b1e1bb7837ca5a66b4853f2a02c96a838a7c7e785e9dbec5297f", size = 11409, upload-time = "2026-12-14T13:24:39.605Z" },
 ]
-provides-extras = ["dev"]
 
 [[package]]
 name = "packaging"

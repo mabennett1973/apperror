@@ -52,6 +52,3 @@ include = ["mab73_apperror*"]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
 python_functions = ["test_*"]
-
-[tool.uv.sources]
-mab73-applogger = { path = "../applogger", editable = true }

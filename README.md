@@ -602,21 +602,6 @@ raise AppError(
 )
 ```
 
-## Contributing
-
-Contributions are welcome! Please read our [Contributing Guide](.github/CONTRIBUTING.md) before submitting a pull request.
-
-### Development Setup
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Make your changes
-4. Run tests: `pytest`
-5. Run linting: `ruff check .`
-6. Commit your changes
-7. Push to your fork
-8. Submit a Pull Request
-
 ## License
 
 This project is licensed under the GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later). See the [LICENSES](LICENSES) folder for details.
