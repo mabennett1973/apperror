@@ -1,10 +1,10 @@
-# mab73-apperror
+# apperror
 
 A powerful, reusable application error handling library for Python that provides structured error management with automatic logging integration across packages and modules.
 
 ## Description
 
-`mab73-apperror` is a lightweight error handling utility that wraps Python's built-in `Exception` class to provide structured error reporting with integrated logging. It's designed to work seamlessly with [`mab73-applogger`](https://github.com/mabennett1973/applogger) (or any standard `logging.Logger`) to provide centralized error control at the application level.
+`apperror` is a lightweight error handling utility that wraps Python's built-in `Exception` class to provide structured error reporting with integrated logging. It's designed to work seamlessly with [`mab73-applogger`](https://github.com/mabennett1973/applogger) (or any standard `logging.Logger`) to provide centralized error control at the application level.
 
 This library is particularly powerful when used across an application with multiple packages and modules, allowing you to:
 - Catch and log different error types across separate packages
@@ -12,6 +12,8 @@ This library is particularly powerful when used across an application with multi
 - Maintain consistent error formatting and structure
 - Create custom error classes with automatic inheritance
 - Separate sensitive data from logged information
+
+> **A note on names:** the project is `apperror` on GitHub. Because PyPI package names must be unique, it is published as `mab73-apperror` and imported as `mab73_apperror`. The `mab73` prefix appears only in installation commands and import statements.
 
 ## Features
 
@@ -454,10 +456,10 @@ uv run pytest
 uv run pytest -v
 
 # Run with coverage report
-uv run pytest --cov=mabennett1973_app_error
+uv run pytest --cov=mab73_apperror
 
 # Run with coverage and missing lines
-uv run pytest --cov=mabennett1973_app_error --cov-report=term-missing
+uv run pytest --cov=mab73_apperror --cov-report=term-missing
 
 # Run specific test file
 uv run pytest tests/unit/test_app_error.py
@@ -496,7 +498,7 @@ The test suite provides comprehensive coverage:
 Run coverage report:
 
 ```bash
-uv run pytest --cov=mabennett1973_app_error --cov-report=html
+uv run pytest --cov=mab73_apperror --cov-report=html
 ```
 
 Then open `htmlcov/index.html` in your browser.
